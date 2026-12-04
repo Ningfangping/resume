@@ -104,7 +104,7 @@
             <h3>携程</h3><p class="panel-role">2026.04 — 至今 · 国际火车票产品经理</p>
             <p class="panel-summary">在国际火车票欧铁产品组负责意铁产线相关产品工作，累计推动 10+ 需求上线，覆盖收益策略、交易规则与用户体验。</p>
             <div class="facts">
-              <div class="fact"><span class="fact-index">01</span><div><strong>TrainPal 慢车补贴实验</strong><ul><li>主导两轮 A/B 实验：首轮按订单金额分梯度，未带来明显收益提升；第二轮比较补贴幅度。</li><li>立减从 3% 调整为 1% 时，订单收益提升 38.32%；列表页至出票各环节转化率和票量未检测到显著下降。</li></ul></div></div>
+              <div class="fact"><span class="fact-index">01</span><div><strong>TrainPal 慢车补贴实验</strong><ul><li>主导两轮 A/B 实验：首轮按订单金额分梯度；第二轮以 3% 立减为对照，比较关闭立减、2% 和 1% 三个实验组。</li><li>相对 3% 对照组，1% 组订单收益指标显著提升 62.77%；出票成功票量指标下降 4.11%，暂无显著差异。</li></ul></div></div>
               <div class="fact"><span class="fact-index">02</span><div><strong>推荐策略实验</strong><p>参与欧铁推荐标签的性价比加权实验，引入承运商维度；发现 Trip 与 TrainPal 用户价格敏感度存在差异，推动差异化上线。Trip 侧订单收益提升 17.6%；新公式由 BI 提供。</p></div></div>
               <div class="fact"><span class="fact-index">03</span><div><strong>意铁退票规则优化</strong><p>从客诉反推页面可退但实际退款失败的问题，定位到订单后端取数口径与票规定义不一致；重写判断逻辑，增加「部分可退」状态并跨部门推动上线。</p></div></div>
               <div class="fact"><span class="fact-index">04</span><div><strong>活动票种与特殊购票信息</strong><p>完成意铁特殊活动票种渠道侧 0→1 接入；从用户评价发现宠物与残障人士购票信息缺口，结合搭售数据和 4 家竞品分析，推动 FAQ 信息披露上线。</p></div></div>
@@ -161,9 +161,16 @@
             <p class="case-footnote">实验周期、样本量及指标计算口径待进一步确认。</p>
           </article>
           <article id="case-subsidy" class="case-panel" data-case-panel="subsidy" hidden>
-            <div class="case-title"><div><span class="case-kicker">02 / 慢车补贴</span><h4>两轮实验，寻找补贴效率</h4><p>不仅观察收益，也关注从列表页到出票的转化与票量。</p></div><span class="case-badge">主导实验</span></div>
-            <div class="experiment-flow"><div><span>第一轮</span><strong>按订单金额分梯度</strong><p>未带来明显收益提升</p></div><i aria-hidden="true">→</i><div><span>第二轮</span><strong>立减 3% → 1%</strong><p>比较不同补贴幅度</p></div><i aria-hidden="true">→</i><div><span>订单收益</span><strong>+38.32%</strong><p>成为最终策略依据</p></div></div>
-            <div class="case-points"><div><span>问题</span><p>补贴有助于价格竞争力，但也会增加成本。如何在维护交易表现的同时，提高补贴效率？</p></div><div><span>行动</span><p>负责 TrainPal 慢车补贴策略优化，主导两轮 A/B 实验，先验证订单金额梯度，再比较立减幅度。</p></div><div><span>结果</span><p>第二轮中立减从 3% 降至 1%，订单收益显著提升 38.32%，成为最终策略依据。</p></div><div><span>联合观察</span><p>列表页至出票各环节转化率及票量未检测到显著下降；未检测到显著下降，不等于证明完全没有影响。</p></div></div>
+            <div class="case-title"><div><span class="case-kicker">02 / 慢车补贴</span><h4>两轮实验，寻找补贴效率</h4><p>同时观察订单收益与出票成功票量，比较不同立减力度。</p></div><span class="case-badge">主导实验</span></div>
+            <div class="experiment-flow"><div><span>第一轮</span><strong>按订单金额分梯度</strong><p>未带来明显收益提升</p></div><i aria-hidden="true">→</i><div><span>第二轮</span><strong>3% 对照 · 三个实验组</strong><p>关闭立减 / 2% / 1%</p></div><i aria-hidden="true">→</i><div><span>1% 组订单收益指标</span><strong>+62.77%</strong><p>相对 3% 对照 · 显著上升</p></div></div>
+            <div class="subsidy-results-head"><strong>第二轮实验结果</strong><span>下单日口径 · 相对 3% 对照组的 Lift</span></div>
+            <div class="subsidy-results" aria-label="慢车立减实验结果比较">
+              <div><h5>关闭立减</h5><dl><div><dt>出票成功票量指标</dt><dd><strong>−8.56%</strong><small>显著下降</small></dd></div><div><dt>订单收益指标</dt><dd><strong>+46.00%</strong><small>显著上升</small></dd></div></dl></div>
+              <div><h5>2% off</h5><dl><div><dt>出票成功票量指标</dt><dd><strong>−0.55%</strong><small>暂无显著差异</small></dd></div><div><dt>订单收益指标</dt><dd><strong>+23.48%</strong><small>暂无显著差异</small></dd></div></dl></div>
+              <div><h5>1% off</h5><dl><div><dt>出票成功票量指标</dt><dd><strong>−4.11%</strong><small>暂无显著差异</small></dd></div><div><dt>订单收益指标</dt><dd><strong>+62.77%</strong><small>显著上升</small></dd></div></dl></div>
+            </div>
+            <div class="case-points"><div><span>问题</span><p>补贴有助于价格竞争力，但也会增加成本。如何在维护交易表现的同时，提高补贴效率？</p></div><div><span>行动</span><p>主导两轮 A/B 实验：先验证订单金额梯度，再以 3% 立减为对照，比较关闭立减、2% 和 1% 三个实验组。</p></div><div><span>结果与选择</span><p>1% 组的订单收益指标显著提升 62.77%，出票成功票量指标变化暂无显著差异，成为最终策略依据。</p></div><div><span>结果解读</span><p>关闭立减虽提升收益指标，但出票成功票量指标显著下降；暂无显著差异不等于证明没有影响。</p></div></div>
+            <p class="case-footnote">截图中 1% 组及对照组的订单收益指标均值均为负；相对提升不代表收益已经转正。</p>
           </article>
           <article id="case-discovery" class="case-panel" data-case-panel="discovery" hidden>
             <div class="case-title"><div><span class="case-kicker">03 / 用户洞察与 0→1</span><h4>从票源和信息缺口出发</h4><p>一个扩展用户可选票种，一个让特殊场景的购票规则更清楚。</p></div><span class="case-badge">功能设计</span></div>
@@ -260,7 +267,22 @@
     <section id="keep" class="keep-section" aria-labelledby="keep-title">
       <div class="wrap">
         <div class="section-head keep-heading"><div><p class="eyebrow"><span></span> Keep · 运动内容产品</p><h2 id="keep-title">从用户洞察到课程迭代</h2></div><p>2022.08 — 2023.05 · 内容产品经理</p></div>
-        <div class="keep-overview"><div><span class="section-label">业务背景</span><h3>会员课程：内容与商业化</h3><p>负责 App 内会员课程的立项与上线。课程是付费会员权益，用户购买会员后才能跟练；业务兼具内容和商业化属性，核心关注会员订单与付费转化率。</p></div><div class="keep-overview-stat"><strong>4 <small>个系列</small></strong><span>独立推进课程项目</span></div></div>
+        <div class="keep-overview"><div><span class="section-label">业务背景</span><h3>会员课程：内容与商业化</h3><p>负责 App 内会员课程的立项与上线。课程是付费会员权益，用户购买会员后才能跟练；业务兼具内容和商业化属性，核心关注会员订单与付费转化率。</p></div><button type="button" class="keep-overview-stat" id="keep-gallery-open" aria-haspopup="dialog" aria-controls="keep-gallery"><strong>4 <small>个系列</small></strong><span>独立推进课程项目</span><small>查看课程图片 ↗</small></button></div>
+        <dialog id="keep-gallery" class="keep-gallery" aria-labelledby="keep-gallery-title" aria-describedby="keep-gallery-description">
+          <div class="keep-gallery-shell">
+            <div class="keep-gallery-head"><div><span class="section-label">KEEP / 课程展示</span><h3 id="keep-gallery-title">课程系列图片</h3><p id="keep-gallery-description">五张课程截图 · 帕梅拉课程为合作参与</p></div><button type="button" id="keep-gallery-close" class="keep-gallery-close" aria-label="关闭课程图片">关闭 <span aria-hidden="true">×</span></button></div>
+            <div class="keep-gallery-content">
+              <div class="keep-gallery-tabs" role="group" aria-label="选择课程图片">
+                <button type="button" class="keep-gallery-tab active" data-keep-course="assets/keep-hiit-intense.jpg" data-keep-course-title="HIIT 暴汗瘦腰腹强效系列" aria-pressed="true">HIIT 暴汗瘦腰腹</button>
+                <button type="button" class="keep-gallery-tab" data-keep-course="assets/keep-hiit-standing.jpg" data-keep-course-title="HIIT 站立瘦腰腹系列" aria-pressed="false">HIIT 站立瘦腰腹</button>
+                <button type="button" class="keep-gallery-tab" data-keep-course="assets/keep-cardio.jpg" data-keep-course-title="跃动燃脂系列" aria-pressed="false">跃动燃脂</button>
+                <button type="button" class="keep-gallery-tab" data-keep-course="assets/keep-pamela.jpg" data-keep-course-title="帕梅拉 · 内啡肽燃脂操系列" aria-pressed="false">帕梅拉 · 内啡肽燃脂操 <small>合作参与</small></button>
+                <button type="button" class="keep-gallery-tab" data-keep-course="assets/keep-beginner.jpg" data-keep-course-title="安全掉秤瘦全身 · 大体重友好系列" aria-pressed="false">安全掉秤瘦全身</button>
+              </div>
+              <figure class="keep-gallery-stage" tabindex="0" aria-label="课程截图，可滚动查看完整图片"><figcaption aria-live="polite"><strong id="keep-gallery-caption">HIIT 暴汗瘦腰腹强效系列</strong><span id="keep-gallery-counter">01 / 05</span></figcaption><img id="keep-gallery-image" src="assets/keep-hiit-intense.jpg" alt="HIIT 暴汗瘦腰腹强效系列的 Keep 课程页面截图"></figure>
+            </div>
+          </div>
+        </dialog>
 
         <div class="keep-subheading"><div><span class="section-label">01 / 用户研究</span><h3>如何确定一门课的方向？</h3></div><p>结合定量画像与定性调研，形成课程立项输入。</p></div>
         <div class="research-grid">
@@ -315,7 +337,20 @@
         </article>
 
         <article class="campus-card modeling-card">
-          <div class="campus-card-head"><div><span class="section-label">03 / 2019 美国大学生数学建模竞赛</span><h3>卢浮宫火灾逃生路径建模</h3><p>2019.02 · ICM Problem D · H 奖</p></div><div class="campus-actions"><span class="campus-badge">团队建模</span><a class="campus-link" href="https://mcmicm.org.cn/news/844.html" target="_blank" rel="noopener noreferrer">查看题目（中英文转载） ↗</a></div></div>
+          <div class="campus-card-head"><div><span class="section-label">03 / 2019 美国大学生数学建模竞赛</span><h3>卢浮宫火灾逃生路径建模</h3><p>2019.02 · ICM Problem D · H 奖</p></div><span class="campus-badge">团队建模</span></div>
+          <details class="problem-detail">
+            <summary class="campus-link">查看题目概要 <span aria-hidden="true">＋</span></summary>
+            <div class="problem-content">
+              <div class="problem-heading"><span>2019 ICM · PROBLEM D</span><h4>Time to Leave the Louvre</h4><p>卢浮宫紧急疏散问题 · 根据题目材料提炼，并非题面全文</p></div>
+              <div class="problem-facts">
+                <div><strong>复杂空间</strong><p>博物馆共有五层，其中两层在地下；展厅、通道和多个出入口构成复杂空间。</p></div>
+                <div><strong>多样人群</strong><p>题干称 2017 年游客超过 810 万人次；客流随时间变化，还需考虑语言、团体及残障游客等差异。</p></div>
+                <div><strong>出口约束</strong><p>金字塔是主要公共入口，另有黎塞留、卡鲁塞尔和狮子门。其他出口的实际可用性和安全问题需核实。</p></div>
+              </div>
+              <div class="problem-requirements"><h5>题目要求</h5><ol><li>建立紧急疏散模型，探索让游客安全、快速撤离的方案，同时让应急人员尽快进入。</li><li>识别限制人流通行的瓶颈，并考虑人群特点、通道及出口条件。</li><li>让模型适应不同威胁：潜在风险可能改变或阻断原有路线；考虑额外出口的使用条件与安全影响。</li><li>验证模型并讨论实施方式，提出应急管理与人群控制建议，说明如何推广到其他大型拥挤建筑。</li></ol></div>
+              <p class="problem-note">提交要求：一页摘要及不超过 20 页的解决方案；参考文献和附录不计入正文页数限制。</p>
+            </div>
+          </details>
           <p class="campus-lead">面对多楼层、多出口的疏散问题，团队将建筑空间转化为可计算的路径模型，结合火灾场景和时间权重研究游客逃生路线。</p>
           <div class="model-flow"><div><span>现实场景</span><strong>楼层平面图</strong><small>多楼层 · 多出口</small></div><i aria-hidden="true">→</i><div><span>模型抽象</span><strong>有向无环图</strong><small>结合火灾逃生模型<br>近似处理变量</small></div><i aria-hidden="true">→</i><div><span>路线选择</span><strong>时间权重 + Dijkstra</strong><small>确定游客逃生路线</small></div></div>
           <div class="transfer-box"><div><span>与产品工作的联系</span><strong>从复杂问题到可分析的方案</strong></div><ul><li>结构化拆解：识别目标、关键变量与约束，将复杂场景转化为清晰的问题框架。</li><li>量化分析与方案权衡：围绕目标定义衡量指标，结合可用数据比较不同方案。</li><li>快速学习与边界意识：理解陌生场景并学习相关方法，结合业务条件判断方案的适用性。</li></ul></div>

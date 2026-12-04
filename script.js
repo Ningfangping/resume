@@ -91,3 +91,44 @@ keepMetricButtons.forEach((button, index) => {
     selectKeepMetric(index + direction, true);
   });
 });
+
+const keepGallery = document.querySelector('#keep-gallery');
+const keepGalleryOpen = document.querySelector('#keep-gallery-open');
+const keepGalleryClose = document.querySelector('#keep-gallery-close');
+const keepGalleryButtons = Array.from(document.querySelectorAll('[data-keep-course]'));
+const keepGalleryImage = document.querySelector('#keep-gallery-image');
+const keepGalleryCaption = document.querySelector('#keep-gallery-caption');
+const keepGalleryCounter = document.querySelector('#keep-gallery-counter');
+const keepGalleryStage = document.querySelector('.keep-gallery-stage');
+
+function selectKeepCourse(index, moveFocus = false) {
+  const selectedIndex = Math.max(0, Math.min(index, keepGalleryButtons.length - 1));
+  const selected = keepGalleryButtons[selectedIndex];
+  keepGalleryButtons.forEach((button, buttonIndex) => {
+    const active = buttonIndex === selectedIndex;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', String(active));
+  });
+  keepGalleryImage.src = selected.dataset.keepCourse;
+  keepGalleryImage.alt = `${selected.dataset.keepCourseTitle}的 Keep 课程页面截图`;
+  keepGalleryCaption.textContent = selected.dataset.keepCourseTitle;
+  keepGalleryCounter.textContent = `${String(selectedIndex + 1).padStart(2, '0')} / ${String(keepGalleryButtons.length).padStart(2, '0')}`;
+  keepGalleryStage.scrollTop = 0;
+  if (moveFocus) selected.focus();
+}
+
+keepGalleryOpen.addEventListener('click', () => {
+  keepGallery.showModal();
+  keepGalleryClose.focus();
+});
+keepGalleryClose.addEventListener('click', () => keepGallery.close());
+keepGallery.addEventListener('close', () => keepGalleryOpen.focus());
+keepGalleryButtons.forEach((button, index) => {
+  button.addEventListener('click', () => selectKeepCourse(index));
+  button.addEventListener('keydown', (event) => {
+    const direction = ['ArrowDown', 'ArrowRight'].includes(event.key) ? 1 : ['ArrowUp', 'ArrowLeft'].includes(event.key) ? -1 : 0;
+    if (!direction) return;
+    event.preventDefault();
+    selectKeepCourse(index + direction, true);
+  });
+});
