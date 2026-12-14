@@ -123,6 +123,29 @@ keepGalleryOpen.addEventListener('click', () => {
 });
 keepGalleryClose.addEventListener('click', () => keepGallery.close());
 keepGallery.addEventListener('close', () => keepGalleryOpen.focus());
+
+const profileDialog = document.querySelector('#profile-dialog');
+const profileOpen = document.querySelector('#profile-open');
+const profileClose = document.querySelector('#profile-close');
+const profileBody = document.querySelector('.profile-body');
+const profileNav = document.querySelector('.profile-nav');
+const profileJumps = Array.from(profileNav.querySelectorAll('[data-profile-jump]'));
+
+profileOpen.addEventListener('click', () => {
+  profileDialog.showModal();
+  profileBody.scrollTop = 0;
+  profileNav.scrollLeft = 0;
+  profileClose.focus();
+});
+profileClose.addEventListener('click', () => profileDialog.close());
+profileDialog.addEventListener('close', () => profileOpen.focus());
+profileJumps.forEach((button) => {
+  button.addEventListener('click', () => {
+    const target = document.getElementById(button.dataset.profileJump);
+    profileBody.scrollTop += target.getBoundingClientRect().top - profileBody.getBoundingClientRect().top;
+  });
+});
+
 keepGalleryButtons.forEach((button, index) => {
   button.addEventListener('click', () => selectKeepCourse(index));
   button.addEventListener('keydown', (event) => {

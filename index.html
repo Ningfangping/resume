@@ -190,26 +190,97 @@
         <section id="ctrip-plan" class="ctrip-plan" aria-labelledby="ctrip-plan-title">
           <div class="projects-heading"><div><span class="section-label">04 / 未来业务规划</span><h3 id="ctrip-plan-title">意铁产线：从收益盘点到业务规划</h3></div><p>以团队收益盘点为起点，探索提收与降本方向。</p></div>
           <div class="plan-diagnosis">
-            <div class="plan-diagnosis-head"><div><span>收益分析</span><h4>不仅看收益，还要看扣费后的净收益</h4></div><p>按净票量加权 · 2026.01.01—2026.11.16 · 元 / 票</p></div>
+            <div class="plan-diagnosis-head"><div><span>收益分析</span><h4>不仅看收益，还要看扣费后的净收益</h4></div></div>
             <div class="plan-formula"><span>单票收入</span><i>−</i><span>单票成本</span><i>−</i><span>单票费用</span><i>=</i><strong>单票净收益</strong></div>
             <div class="plan-comparison">
-              <div><span>TrainPal · 单票收益 → 单票净收益</span><strong>0.74 <i>→</i> −0.32</strong><p>单票收益为正，扣除费用后净收益为负。</p></div>
-              <div><span>Trip.com · 单票收益 → 单票净收益</span><strong>5.73 <i>→</i> 3.42</strong><p>扣除费用后单票净收益仍为正。</p></div>
+              <div><span>第一步 · 经营收益</span><strong>收入 <i>−</i> 成本</strong><p>比较不同收入来源与补贴、营销等成本。</p></div>
+              <div><span>第二步 · 扣费后收益</span><strong>经营收益 <i>−</i> 费用</strong><p>进一步纳入支付、技术等费用，观察整体贡献。</p></div>
             </div>
             <dl class="plan-definitions">
-              <div><dt>单票收入</dt><dd>佣金、预定费（BKF）、X 产品收益，以及汇率、退改与结算相关收入。</dd></div>
-              <div><dt>单票成本</dt><dd>立减、优惠券、X 产品及 coins 对应的成本。</dd></div>
-              <div><dt>单票费用</dt><dd>卡费与技术费。</dd></div>
-              <div><dt>单票净收益</dt><dd>单票收入减去单票成本与单票费用；表中成本和费用以负数列示，计算时按支出绝对值扣减。</dd></div>
+              <div><dt>单票收入</dt><dd>交易、附加服务及结算相关收入。</dd></div>
+              <div><dt>单票成本</dt><dd>优惠、营销及附加产品对应的成本。</dd></div>
+              <div><dt>单票费用</dt><dd>支付与技术等费用。</dd></div>
+              <div><dt>单票净收益</dt><dd>单票收入减去单票成本与单票费用。</dd></div>
             </dl>
           </div>
           <div class="plan-grid" aria-label="意铁未来业务规划方向">
-            <article class="plan-card"><span class="plan-number">01 / 提收</span><h4>优化佣金与推荐策略</h4><p>结合基础佣金、激励佣金及不同地区费率，考虑对同路线 Trenitalia 方案加权；后续探索将佣金配置转化为推荐权重。</p><small>同时关注价格、行程和用户选择</small></article>
-            <article class="plan-card"><span class="plan-number">02 / 提收</span><h4>高等级座席与升级</h4><p>前置展示设施、价格与退改差异，探索票价倒挂或低价差场景的升级推荐；订后升舱可评估接入供应商 API。</p><small>比较票规、库存与实际佣金</small></article>
+            <article class="plan-card"><span class="plan-number">01 / 提收</span><h4>优化供给与推荐策略</h4><p>结合行程、价格与用户偏好，探索推荐结果与供给的匹配方式。</p><small>同时关注价格、行程和用户选择</small></article>
+            <article class="plan-card"><span class="plan-number">02 / 提收</span><h4>高等级座席与升级</h4><p>前置展示设施、价格与退改差异，探索适合不同出行场景的升级选择。</p><small>综合考虑票规、库存与用户需求</small></article>
             <article class="plan-card"><span class="plan-number">03 / 提收</span><h4>拓展附加服务</h4><p>探索附加服务加购页，将选座、保障等服务结合用户场景展示，并评估更多出行产品的适配性。</p><small>关注适用人群、履约和净贡献</small></article>
-            <article class="plan-card"><span class="plan-number">04 / 用户策略</span><h4>按需求做用户分层</h4><p>结合地区特征和真实行为信号识别不同需求，为高等级座席、灵活票及多人出行提供更合适的选择。</p><small>展示价格与权益差异，保留用户选择</small></article>
-            <article class="plan-card"><span class="plan-number">05 / 降本</span><h4>精细化快车补贴</h4><p>对比不同快车立减力度，评估成本与收益变化，并同步观察列表至出票的转化及票量。</p><small>截至 2026.12.03，快车补贴实验仍在进行中</small></article>
+            <article class="plan-card"><span class="plan-number">04 / 用户策略</span><h4>按需求做用户分层</h4><p>结合地区特征和真实行为信号识别不同需求，为高等级座席、灵活票及多人出行提供更合适的选择。</p><small>展示价格与权益差异，保留用户选择</small><button type="button" id="profile-open" class="profile-open" aria-haspopup="dialog" aria-controls="profile-dialog">查看用户画像 <span aria-hidden="true">＋</span></button></article>
+            <article class="plan-card"><span class="plan-number">05 / 降本</span><h4>评估补贴投入效率</h4><p>结合成本、用户体验与交易转化，探索更合适的补贴投入方式。</p><small>通过实验评估投入与效果</small></article>
           </div>
+          <dialog id="profile-dialog" class="keep-gallery profile-dialog" aria-labelledby="profile-title" aria-describedby="profile-description">
+            <div class="keep-gallery-shell">
+              <div class="keep-gallery-head"><div><span class="section-label">ITALY RAIL / 用户画像</span><h3 id="profile-title">TrainPal 与 Trip.com 用户画像</h3><p id="profile-description">意铁业务 · 两平台用户及订单结构对比</p></div><button type="button" id="profile-close" class="keep-gallery-close" aria-label="关闭用户画像">关闭 <span aria-hidden="true">×</span></button></div>
+              <nav class="profile-nav" aria-label="用户画像维度目录">
+                <button type="button" data-profile-jump="profile-overview">总体画像</button><button type="button" data-profile-jump="profile-trains">快慢车</button><button type="button" data-profile-jump="profile-suppliers">供应商与本地用户</button><button type="button" data-profile-jump="profile-journeys">单程与往返</button><button type="button" data-profile-jump="profile-ages">年龄</button><button type="button" data-profile-jump="profile-passengers">订单人数</button><button type="button" data-profile-jump="profile-booking">提前预订</button><button type="button" data-profile-jump="profile-return">往返天数</button><button type="button" data-profile-jump="profile-routes">热门线路</button><button type="button" data-profile-jump="profile-seats">座席与票价</button><button type="button" data-profile-jump="profile-fares">票种</button><button type="button" data-profile-jump="profile-distance">长短途</button><button type="button" data-profile-jump="profile-conversion">新老客与转化</button><button type="button" data-profile-jump="profile-repeat">复购</button><button type="button" data-profile-jump="profile-strategy">业务方向</button>
+              </nav>
+              <div class="profile-body">
+                <section id="profile-overview" class="profile-topic" aria-labelledby="profile-overview-title">
+                  <div class="profile-topic-head"><span>OVERVIEW / 总体画像</span><h4 id="profile-overview-title">从人群与行程结构理解平台差异</h4><p>目录可横向滑动；点击维度可快速跳转，也可向下浏览全部内容。</p></div>
+                  <div class="profile-summary"><div><span>TRAINPAL / TP</span><strong>本地 · 短途 · 临期 · 单人</strong><p>偏向意大利本地用户与单人通勤场景，重点关注交易效率、转化与复购。</p></div><div><span>TRIP.COM / TRIP</span><strong>非本地 · 长途 · 提前 · 多人</strong><p>偏向非本地游客与多人出行，关注座席、票规与整单权益。</p></div></div>
+                  <p class="profile-note">以上为总体倾向，不代表每位用户；下方使用定性对比，不表示具体差距。</p>
+                </section>
+                <section id="profile-trains" class="profile-topic" aria-labelledby="profile-trains-title">
+                  <div class="profile-topic-head"><span>01 / 车型结构</span><h4 id="profile-trains-title">快慢车结构</h4></div>
+                  <div class="profile-summary"><div><span>TRAINPAL</span><strong>慢车为主</strong><p>快车使用占比相对较低。</p></div><div><span>TRIP.COM</span><strong>快车占比相对较高</strong><p>快慢车结构与 TrainPal 不同。</p></div></div>
+                </section>
+                <section id="profile-suppliers" class="profile-topic" aria-labelledby="profile-suppliers-title">
+                  <div class="profile-topic-head"><span>02 / 供给与市场</span><h4 id="profile-suppliers-title">供应商与本地用户</h4></div>
+                  <div class="profile-summary"><div><span>TRAINPAL</span><strong>本地用户占比较高</strong><p>供应商结构以本地铁路供给为主。</p></div><div><span>TRIP.COM</span><strong>非本地用户较多</strong><p>不同承运商的订单结构存在差异。</p></div></div>
+                </section>
+                <section id="profile-journeys" class="profile-topic" aria-labelledby="profile-journeys-title">
+                  <div class="profile-topic-head"><span>03 / 行程类型</span><h4 id="profile-journeys-title">单程与往返</h4></div>
+                  <div class="profile-summary"><div><span>TRAINPAL</span><strong>单程订单为主</strong><p>关注短途预订效率。</p></div><div><span>TRIP.COM</span><strong>单程订单为主</strong><p>同时关注往返行程的选择体验。</p></div></div>
+                </section>
+                <section id="profile-ages" class="profile-topic" aria-labelledby="profile-ages-title">
+                  <div class="profile-topic-head"><span>04 / 用户年龄</span><h4 id="profile-ages-title">年龄分布</h4></div>
+                  <div class="profile-summary"><div><span>TRAINPAL</span><strong>年轻客群较多</strong><p>整体年龄结构相对更年轻。</p></div><div><span>TRIP.COM</span><strong>年轻客群较多</strong><p>年龄峰值区间相对较高。</p></div></div>
+                </section>
+                <section id="profile-passengers" class="profile-topic" aria-labelledby="profile-passengers-title">
+                  <div class="profile-topic-head"><span>05 / 出行人数</span><h4 id="profile-passengers-title">订单人数</h4></div>
+                  <div class="profile-summary"><div><span>TRAINPAL</span><strong>单人订单占比较高</strong><p>适合关注快速填写与预订体验。</p></div><div><span>TRIP.COM</span><strong>多人订单相对较多</strong><p>可关注多人信息填写和整单权益。</p></div></div>
+                </section>
+                <section id="profile-booking" class="profile-topic" aria-labelledby="profile-booking-title">
+                  <div class="profile-topic-head"><span>06 / 预订时间</span><h4 id="profile-booking-title">提前预订时间</h4></div>
+                  <div class="profile-summary"><div><span>TRAINPAL</span><strong>临期预订更集中</strong><p>当天出发和临近出发的预订更常见。</p></div><div><span>TRIP.COM</span><strong>提前规划相对更多</strong><p>可关注提前选购与行程比较。</p></div></div>
+                </section>
+                <section id="profile-return" class="profile-topic" aria-labelledby="profile-return-title">
+                  <div class="profile-topic-head"><span>07 / 往返间隔</span><h4 id="profile-return-title">往返行程天数差</h4></div>
+                  <div class="profile-summary"><div><span>TRAINPAL</span><strong>短间隔往返较多</strong><p>当天往返是值得关注的场景。</p></div><div><span>TRIP.COM</span><strong>短间隔往返较多</strong><p>可优化往返日期与行程选择。</p></div></div>
+                </section>
+                <section id="profile-routes" class="profile-topic" aria-labelledby="profile-routes-title">
+                  <div class="profile-topic-head"><span>08 / 线路分布</span><h4 id="profile-routes-title">热门线路</h4></div>
+                  <div class="profile-summary"><div><span>整体线路</span><strong>分布较分散</strong><p>用户需求覆盖多条出行线路。</p></div><div><span>快车线路</span><strong>热门线路相对集中</strong><p>可围绕重点线路优化比较体验。</p></div></div>
+                </section>
+                <section id="profile-seats" class="profile-topic" aria-labelledby="profile-seats-title">
+                  <div class="profile-topic-head"><span>09 / 座席与价格</span><h4 id="profile-seats-title">座席与票价</h4></div>
+                  <div class="profile-summary"><div><span>TRAINPAL</span><strong>基础座席选择较多</strong><p>清晰展示不同座席的价格与权益。</p></div><div><span>TRIP.COM</span><strong>高等级座席占比相对较高</strong><p>可关注设施、退改规则与升级选择。</p></div></div>
+                </section>
+                <section id="profile-fares" class="profile-topic" aria-labelledby="profile-fares-title">
+                  <div class="profile-topic-head"><span>10 / 票种</span><h4 id="profile-fares-title">票种分布</h4></div>
+                  <div class="profile-summary"><div><span>ITALO</span><strong>多种票种可选</strong><p>不同票种对应不同价格与灵活性。</p></div><div><span>TRENITALIA / TI</span><strong>票种随车型有所区别</strong><p>展示时需帮助用户理解适用条件和权益。</p></div></div>
+                </section>
+                <section id="profile-distance" class="profile-topic" aria-labelledby="profile-distance-title">
+                  <div class="profile-topic-head"><span>11 / 行程距离</span><h4 id="profile-distance-title">长短途</h4></div>
+                  <div class="profile-summary"><div><span>TRAINPAL</span><strong>短途订单较多</strong><p>关注便捷、快速的出行预订。</p></div><div><span>TRIP.COM</span><strong>长途订单较多</strong><p>关注行程比较与座席选择。</p></div></div>
+                </section>
+                <section id="profile-conversion" class="profile-topic" aria-labelledby="profile-conversion-title">
+                  <div class="profile-topic-head"><span>12 / 用户转化</span><h4 id="profile-conversion-title">新老客与转化</h4></div>
+                  <div class="profile-summary"><div><span>TRAINPAL APP</span><strong>老客转化相对较高</strong><p>关注新客首次交易体验。</p></div><div><span>TRIP.COM APP</span><strong>老客转化相对较高</strong><p>结合不同渠道观察用户转化。</p></div></div>
+                </section>
+                <section id="profile-repeat" class="profile-topic" aria-labelledby="profile-repeat-title">
+                  <div class="profile-topic-head"><span>13 / 用户留存</span><h4 id="profile-repeat-title">复购率</h4></div>
+                  <div class="profile-summary"><div><span>TRAINPAL</span><strong>复购表现相对活跃</strong><p>关注持续使用与老客留存。</p></div><div><span>TRIP.COM</span><strong>关注复购与留存</strong><p>分别观察新客与老客的后续使用。</p></div></div>
+                </section>
+                <section id="profile-strategy" class="profile-topic" aria-labelledby="profile-strategy-title">
+                  <div class="profile-topic-head"><span>BUSINESS IMPLICATIONS / 业务方向</span><h4 id="profile-strategy-title">从画像到可探索的策略</h4></div>
+                  <div class="profile-summary"><div><span>TRAINPAL</span><strong>优化高频出行体验</strong><p>关注短途、临期用户的交易体验与复购。</p></div><div><span>TRIP.COM</span><strong>提升出行选择体验</strong><p>关注长途及多人出行，清晰展示价格、权益与票规。</p></div></div>
+                </section>
+              </div>
+            </div>
+          </dialog>
           <div class="plan-validation"><strong>验证重点</strong><p>将收益、票量与各环节转化结合观察；对座席和服务同时核对用户权益、库存及履约条件。</p></div>
           <p class="plan-period">以上为团队收益盘点及规划方向，不等同于已上线的个人项目。</p>
         </section>
